@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title><meta charset="utf-8"></title>
+	<title>Luiz Marcondes</title>
 </head>
 <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
@@ -15,200 +16,202 @@
 
 <body>
 
-	<header class="header">
-		<nav class="header">
-			<div id="logo">
-				<h2 class="logo1">Portfo<span>lio</span></h2>
-			</div>
-			<ul>
-				<li><a href="#">Home</a></li>
-				<li><a href="#main">Sobre</a></li>
-				<li><a href="#services">Sites criados</a></li>
-				<li><a href="#skills">Habilidades</a></li>
-				<li><a href="#contato">Contato</a></li>
-			</ul>		
-		</nav>
+  <header class="header">
+    <nav class="navbar" id="navbar">
+      <div id="logo">
+        
+        <h2 class="logo1">Port<span>fólio</span></h2>
+      </div>
 
-	</header>
+      <!-- botão hambúrguer (visible on mobile via CSS) -->
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu">☰</button>
 
-<div id="geral">
+      <ul class="navegacao">
+        <li><a href="#">Home</a></li>
+        <li><a href="#main">Sobre</a></li>
+        <li><a href="#services">Sites criados</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div id="topo">
+  <div id="topo">
     <div class="fundo"></div>
     <div class="content">
-        <h4>Olá, meu nome é</h4>
-        <h1>Luiz <span>marcondes</span></h1>
-        <h3>Eu sou desenvolvedor web.</h3>
-        <div class="newslatter">
-            <form>
-                <input type="email" name="email" id="mail" placeholder="fernandofatea@hotmail.com">
-                <input type="submit" name="submit" value="Entre em contato">
-            </form>
-        </div>
+      <h4>Olá, meu nome é</h4>
+      <h1>Luiz <span>Marcondes</span></h1>
+      <h3>Eu sou desenvolvedor web.</h3>
+      </br>
+      <h4 class="contatoh4">Entre em contato!</h4>
+      <div class="email">
+          <form action="https://formsubmit.co/fernandofatea@hotmail.com" method="POST">
+            <input type="text" name="name" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu e-mail" required>
+            <textarea name="message" placeholder="Escreva sua mensagem..." required></textarea>
+            <button type="submit">Enviar <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+      </div>
     </div>
-</div>
+  </div>
 
-</div>
+  <!-- resto do conteúdo (sobre, services, skills, footer) -->
+  <section class="sobre" id="main">
+    <div class="main">
+      <div class="sobre-texto">
+        <h2>Sobre mim</h2>
+        <h5>Desenvolvedor <span>& Web Designer</span></h5>
+        <p>Desenvolvedor Front-end com conhecimento em HTML, CSS e JavaScript. Apaixonado por programação. Em busca de novos desafios.</p>
+        <button type="button" class="conversar">Vamos conversar!</button>
 
-<section class="about" id="main">
-		<div class="main" >
-			
-			<div class="about-text">
-				<h2>Sobre mim</h2>
-				<h5>Desenvolvedor <span>& Web Designer</span></h5>
-				<p>Desenvolvedor Front-end com conhecimento em HTML, CSS e JavaScript. Apaixonado por programação. Em busca de novos desafios.
-
-
-</p>
-				<button type="button">Vamos conversar!</button>
-			</div>
-		</div>
-	</section>
-
-<!-----service section start----------->
-	<div class="service" id="services">
-		<div class="title">
-			<h2>Sites criados</h2>
-		</div>
-
-<div class="container">
-    <div class="box">
-        <div class="card">
-            <i class="fas fa-bars"></i>
-            <h5>Arquitetura</h5>
-            <div class="pra">
-                <p>Um site desenvolvido para uma profissional do ramo de arquitetura.</p>
-                <p style="text-align: center;">
-                    <a class="button" href="https://adriellymoreira.netlify.app">Acesse</a>
-                </p>		
-            </div>
-        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="box">
+  <div class="service" id="services">
+    <div class="title"><h2>Sites criados</h2></div>
+    <div class="container">
+      <div class="box">
         <div class="card">
-            <i class="fas fa-bars"></i>
-            <h5>Ct.Fitness</h5>
-            <div class="pra">
-                <p>Um site desenvolvido para uma academia.</p>
-                <p style="text-align: center;">
-                    <a class="button" href="https://ctfitness.netlify.app">Acesse</a>
-                </p>
-            </div>
+          <i class="fas fa-bars"></i>
+          <h5>Arquitetura</h5>
+          <div class="pra">
+            <p>Um site desenvolvido para uma profissional do ramo de arquitetura.</p>
+            <p style="text-align:center"><a class="button" href="https://adriellymoreira.netlify.app">Acesse</a></p>
+          </div>
         </div>
+      </div>
+
+      <div class="box">
+        <div class="card">
+          <i class="fas fa-bars"></i>
+          <h5>Ct.Fitness</h5>
+          <div class="pra">
+            <p>Um site desenvolvido para uma academia.</p>
+            <p style="text-align:center"><a class="button" href="https://ctfitness.netlify.app">Acesse</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="card">
+          <i class="fas fa-bars"></i>
+          <h5>Em breve</h5>
+          <div class="pra">
+            <p></p>
+            <p style="text-align:center"><a class="button" href="#">Acesse</a></p>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="box">
-        <div class="card">
-            <i class="fas fa-bars"></i>
-            <h5>Em breve</h5>
-            <div class="pra">
-                <p></p>
-                <p style="text-align: center;">
-                    <a class="button" href="https://ctfitness.netlify.app">Acesse</a>
-                </p>
-            </div>
-        </div>
-    	</div>
-
-		</div>
-<br><br>
+  </div>
 
   <div class="skills" id="skills">
-  	<h2>HABILIDADES</h2>
-  	<h3>FRONT-END</h3>
+    <h2>Habilidades</h2>
+    <h3>Front-End</h3>
 
-  	<div class="skill">
-    <i class="fab fa-html5"></i>
-    <span>HTML</span>
-    <div class="bar">
-     <div class="fill" data-width="95%"></div>
+    <div class="skill">
+      <i class="fab fa-html5"></i>
+      <span>HTML</span>
+      <div class="barra">
+       <div class="fill" data-width="95%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <i class="fab fa-css3-alt"></i>
+      <span>CSS</span>
+      <div class="barra">
+        <div class="fill" data-width="80%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <i class="fab fa-js"></i>
+      <span>JavaScript</span>
+      <div class="barra">
+        <div class="fill" data-width="60%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <i class="fab fa-bootstrap"></i>
+      <span>Bootstrap</span>
+      <div class="barra">
+        <div class="fill" data-width="50%"></div>
+      </div>
     </div>
   </div>
 
-  <div class="skill">
-    <i class="fab fa-css3-alt"></i>
-    <span>CSS</span>
-    <div class="bar">
-      <div class="fill" data-width="80%"></div>
+  <footer id="contato">
+    <p>Luiz Fernanado Marcondes</p>
+    <div class="social">
+      <a href="mailto:fernandofatea@hotmail.com?subject=Contato%20do%20site&body=Olá%20Fernando,%20gostaria%20de%20falar%20sobre..."><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://github.com/fleedermaus"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/luiz-fernando-marcondes-613205232"><i class="fab fa-linkedin"></i></a>
+      <a href="https://wa.me/5512997756338" target="blank"><i class="fab fa-whatsapp"></i></a>
     </div>
-  </div>
+    <p class="end">CopyRight por Luiz Fernnado Marcondes</p>
+  </footer>
 
-  <div class="skill">
-    <i class="fab fa-js"></i>
-    <span>JavaScript</span>
-    <div class="bar">
-      <div class="fill" data-width="60%"></div>
-    </div>
-  </div>
+  <!-- SCRIPTS -->
+  <script>
+    // anima barras de skill
+    const fills = document.querySelectorAll('.fill');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = entry.target;
+          target.style.width = target.getAttribute("data-width");
+          observer.unobserve(target);
+        }
+      });
+    }, { threshold: 0.5 });
+    fills.forEach(bar => observer.observe(bar));
+  </script>
 
-  <div class="skill">
-    <i class="fab fa-bootstrap"></i>
-    <span>Bootstrap</span>
-    <div class="bar">
-      <div class="fill" data-width="50%"></div>
-    </div>
-  </div>
-</div>
-
-	<!------footer start--------->
-	<footer id="contato">
-		<p>Luiz Fernnado Marcondes</p>
-		<p></p>
-		<div class="social">
-			<a href="https://www.facebook.com/luizfernando.marcondes.16"><i class="fab fa-facebook-f"></i></a>
-			<a href="https://www.instagram.com/fernando_lfmarcondes/"><i class="fab fa-instagram"></i></a>
-			<a href="http://wa.me/5512997756338"><i class="fab fa-whatsapp"></i></a>
-		</div>
-
-
-		
-		<p class="end">CopyRight por Luiz Fernnado Marcondes</p>
-	</footer>
-</div>
-
-	<script>
-  const fills = document.querySelectorAll('.fill');
-
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const target = entry.target;
-        target.style.width = target.getAttribute("data-width");
-        observer.unobserve(target); // anima só uma vez
-      }
-    });
-  }, { threshold: 0.5 });
-
-  fills.forEach(bar => {
-    observer.observe(bar);
-  });
-</script>
-
+  <script>
+    // troca de fundo simples
+    const fundo = document.querySelector('#topo .fundo');
+    const imagens = ['img/background7.jpg','img/background5.jpg'];
+    let index = 0;
+    function trocarFundo() {
+      fundo.style.opacity = 0;
+      setTimeout(() => {
+        fundo.style.backgroundImage = `url('${imagens[index]}')`;
+        fundo.style.opacity = 1;
+        index = (index + 1) % imagens.length;
+      }, 1500);
+    }
+    setInterval(trocarFundo, 5000);
+  </script>
 
 <script>
-const fundo = document.querySelector('#topo .fundo');
-const imagens = [
- 
-  'img/background7.jpg',
-  'img/background5.jpg'
-];
-let index = 0;
+(function(){
+  const menuBtn = document.getElementById("menu-btn");
+  const navegacao = document.querySelector(".navegacao");
 
-function trocarFundo() {
-  // Começa fade-out
-  fundo.style.opacity = 0;
+  if (menuBtn && navegacao) {
+    menuBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      navegacao.classList.toggle("active");
+      menuBtn.classList.toggle("active"); // anima o botão
+    });
 
-  setTimeout(() => {
-    // Troca a imagem quando estiver invisível
-    fundo.style.backgroundImage = `url('${imagens[index]}')`;
-    fundo.style.opacity = 1; // fade-in
-    index = (index + 1) % imagens.length; // próxima imagem
-  }, 1500); // tempo deve ser igual ao do CSS transition
-}
+    // fecha o menu ao clicar fora
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".navegacao") && !e.target.closest("#menu-btn")) {
+        navegacao.classList.remove("active");
+        menuBtn.classList.remove("active");
+      }
+    });
+  }
+})();    
 
-// inicia o loop
-setInterval(trocarFundo, 5000); // troca a cada 5 segundos
+
+    
 </script>
+
 
 
 </body>

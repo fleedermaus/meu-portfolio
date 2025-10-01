@@ -9,31 +9,14 @@ html {
   scroll-behavior: smooth;
 }
 
-nav{
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	padding-top: 45px;
-	padding-left: 8%;
-	padding-right: 8%;
-}
-}
-nav ul li{
-	list-style-type: none;
-	display: inline-block;
-	padding: 0;
-	margin: 0;
-	font-family: 'Josefin Sans', sans-serif;
-	box-sizing: border-box;
+
+
 }
 
 .header{
-  background-color: ;
   border-radius: 10px;
   font-family: 'Poppins', sans-serif;
 }
-
-
 
 #topo {
   position: relative;
@@ -67,6 +50,20 @@ nav ul li{
   100% { background-image: url('img/background8.jpg'); }
 }
 
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+  z-index: 1001; /* fica sempre por cima */
+}
+
+.navegacao {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
 nav{
 	display: flex;
 	align-items: center;
@@ -83,50 +80,38 @@ nav{
     text-align: center;
     height: 50px;
     padding-right: 100px;
-
 }
 
 span{
 	color: #f9004d;
 }
+
 nav ul li{
 	list-style-type: none;
 	display: inline-block;
 	padding: 10px  25px;
 }
+
 nav ul li a{
 	color: white;
 	text-decoration: none;
 	font-weight: bold;
 	text-transform: capitalize;
 	font-family: 'Poppins', sans-serif;
-
 }
+
 nav ul li a:hover{
 	color: #f9004d;
 	transition: 0.3s;
 }
-.btn{
-	background-color:#f9004d;
-	color: white;
-	text-decoration: none;
-	border: 2px solid transparent;
-	font-weight: bold;
-	padding: 10px 25px;
-	border-radius: 30px;
-	transition: transform .4s; 
-}
-.btn:hover{
-	transform: scale(1.2);
-}
+
 .content{
 	position: absolute;
 	top: 50%;
 	left:8%;
 	transform: translateY(-50%);
-
-
 }
+
 h1{
 	color: white;
 	margin: 20px 0px 20px;
@@ -142,73 +127,106 @@ h4{
 	letter-spacing: 2px;
 	font-size: 20px;
 }
-.newslatter form{
-	width: 380px;
-	max-width: 100%;
-	position: relative;
-}
-.newslatter form input:first-child{
-	display: inline-block;
-	width: 100%;
-	padding: 14px 130px 14px 15px;
-	border: 2px solid #f9004d;
-	outline: none;
-	border-radius: 30px;
-}
-.newslatter form input:last-child{
-	position: absolute;
-	display: inline-block;
-	outline: none;
-	border: none;
-	padding: 10px 30px;
-	border-radius: 30px;
-	background-color:#f9004d;
-	color: white;
-	box-shadow: 0px 0px 5px #000, 0px 0px 15px #858585;
-	top: 6px;
-	right: 6px; 
+
+/* NOVO FORMULÁRIO DE CONTATO */
+.email {
+  margin-top: 20px;
 }
 
-.about{
+.email form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.email form input,
+.email form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #f9004d;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.email form input:focus,
+.email form textarea:focus {
+  border-color: #ff4d79;
+  box-shadow: 0 0 8px rgba(249, 0, 77, 0.5);
+}
+
+.email form textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.email form button {
+  background: #f9004d;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.email form button:hover {
+  background: transparent;
+  border: 2px solid #f9004d;
+  color: #f9004d;
+}
+/* FIM DO FORMULÁRIO */
+
+.sobre{
 	width: 100%;
 	padding: 100px 0px;
 	background-color: #191919;
 }
-.about img{
-	height: auto;
-	width: 430px;
-}
-.about-text{
+
+.sobre-texto{
 	width: 550px;
+	margin-left: 100px;
 }
+
 .main{
-	width: 1130px;
 	max-width: 95%;
 	margin: 0 auto;
 	display: flex;
 	align-items: center;
 	justify-content: space-around;
 }
-.about-text h2{
+.sobre-texto h2{
 	color: white;
 	font-size: 75px;
 	text-transform: capitalize;
 	margin-bottom: 20px;
 }
-.about-text h5{
+.sobre-texto h5{
 	color: white;
 	letter-spacing: 2px;
 	font-size: 22px;
 	margin-bottom: 25px;
 	text-transform: capitalize;
 }
-.about-text p{
+.sobre-texto p{
 	color: #fcfc;
 	letter-spacing: 1px;
 	line-height: 28px;
 	font-size: 18px;
 	margin-bottom: 45px;
 }
+
 button{
 	background-color:#f9004d;
 	color: white;
@@ -230,16 +248,15 @@ button:hover{
 	width: 100%;
 	padding: 100px 0px;
 }
+
 .title h2{
 	color: white;
 	font-size: 75px;
-	width: 1130px;
 	margin: 30px auto;
 	text-align: center;
 }
 .box{
 	display: flex;
-
 	justify-content: center;
 	align-items: center;
 	min-height: 400px;
@@ -249,7 +266,7 @@ button:hover{
 	width: 335px;
 	padding: 20px 35px;
 	background: #191919;
-	border-radius: 20px;
+	border-radius: 12px;
 	margin: 15px;
 	position: relative;
 	overflow: hidden;
@@ -259,7 +276,6 @@ button:hover{
 .card:hover{
   transform: scale(1.15);
   border: 2px solid lightpink;
-
 }
 .card i{
 	font-size: 50px;
@@ -267,7 +283,6 @@ button:hover{
 	text-align: center;
 	margin: 25px 0px;
 	color: #f9004d;
-
 }
 
 h5{
@@ -278,7 +293,7 @@ h5{
 
 .pra p{
 	color: #fcfc;
-	font-size: 16px;
+	font-size: 18px;
 	line-height: 27px;
 	margin-bottom: 25px;
 }
@@ -297,36 +312,7 @@ h5{
 	border: 2px solid #f9004d;
 	cursor: pointer;
 }
-.contact-me{
-	width: 100%;
-	height: 290px;
-	background: #191919;
-	display: flex;
-	align-items: center;
-	flex-direction: column;
-	justify-content: center;
-}
-.contact-me p{
-	color: white;
-	font-size: 30px;
-	font-weight: bold;
-	margin-bottom: 25px;
-}
-.contact-me .button-two{
-	background-color:#f9004d;
-	color: white;
-	text-decoration: none;
-	border: 2px solid transparent;
-	font-weight: bold;
-	padding: 13px 30px;
-	border-radius: 30px;
-	transition: .4s; 
-}
-.contact-me .button-two:hover{
-	background-color: transparent;
-	border: 2px solid #f9004d;
-	cursor: pointer;
-}
+
 footer{
 	position: relative;
 	width: 100%;
@@ -376,7 +362,7 @@ footer p:nth-child(2){
 	bottom: 35px;
 	font-size: 14px; 
 }
-	padding: 10px  25px;
+.padding: 10px  25px;
 }
 nav ul li a{
 	color: white;
@@ -391,28 +377,28 @@ nav ul li a:hover{
 
 .logo1{
 	color: white;
-	font-size: 35px;
+	font-size: clamp(30px, 4vw, 35px);
 	letter-spacing: 1px;
 	cursor: pointer;
-	
 }
 
 body{
-background-color: black;
+  background-color: black;
+  font-family: 'Inter', sans-serif;
+  color: #F1F5F9;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* previne scroll horizontal */
 }
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  color: #F1F5F9;
+}
+
 span{
 	color: #f9004d;
-}
-
-.skills {
-  width: 100%;           /* ocupa a tela toda */
-  background: #222;       /* fundo escuro */
-  padding: 50px 0;        /* espaçamento em cima/baixo */
-
-  display: flex;          /* ativa flexbox */
-  flex-direction: column; /* organiza em coluna */
-  align-items: center;    /* centraliza conteúdo no eixo horizontal */
-  text-align: left;       /* mantém texto alinhado à esquerda */
 }
 
 .skills h2 {
@@ -434,18 +420,14 @@ span{
   color: white;
   margin-bottom: 20px;
   text-align: center;
-    font-family: 'Poppins', sans-serif;
-
-
-
+  font-family: 'Poppins', sans-serif;
 }
 
 .skills h3 {
   font-size: 18px;
   margin-bottom: 10px;
   text-align: center;
-    font-family: 'Poppins', sans-serif;
-
+  font-family: 'Poppins', sans-serif;
 }
 
 .skills {
@@ -479,13 +461,12 @@ span{
   color: white;
 }
 
-.bar {
+.barra {
   flex: 1;
   height: 10px;
   background: #e0e0e0;
   border-radius: 5px;
   overflow: hidden;
-  margin-left: 10px;
 }
 
 .fill {
@@ -502,21 +483,205 @@ span{
   transition: 0.3s;
 }
 
-
-
-
 .container {
     display: flex;       /* ativa o Flexbox */
     gap: 20px;           /* espaço entre os boxes */
     flex-wrap: wrap;     /* quebra para a próxima linha se não couber */
 }
 
+.container, header, main {
+  max-width: 100vw;  /* nunca ultrapassa a largura da viewport */
+  box-sizing: border-box; /* padding não aumenta largura */
+}
+
 .box {
     flex: 1 1 300px;     /* cresce, encolhe, largura mínima de 300px */
 }
-#menu{
-background-color: green;
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+  h1 {
+    color: white;
+    margin: 10px 0px 20px;
+    font-size: 37.5px;
+  }
+
+  h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 25px;
+  }
+
+  h4 {
+    color: #fcfc;
+    letter-spacing: 2px;
+    font-size: 15px;
+  }
+
+  .contatoh4{
+  	color: white;
+
+  }
+
+
+  .email form {
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
-#topomeio{
-background-color: blueviolet;
+
+  #topo .fundo {
+    height: 70vh;
+  }
+
+  #topo {
+    height: 70vh;
+    width: 100%;
+    padding-top: 60px;
+  }
+
+  .sobre-texto{
+	margin-left: 0px;
+  }
+
+  .sobre-texto h2 {
+    color: white;
+    font-size: 37.5px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .sobre-texto h5 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .sobre-texto p {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .conversar {
+    visibility: hidden;
+  }
+
+  .sobre {
+    height: 420px;
+    padding: 100px 0px;
+  }
+
+  .service {
+    width: 100%;
+    padding: 20px 0px;
+  }
+
+  .title h2 {
+    font-size: 45px;
+  }
+
+  h5 {
+    font-size: 23px;
+  }
+
+  .pra p {
+    font-size: 18px;
+  }
+
+  .skill {
+    width: 350px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+
+  .skills h2 {
+    font-size: 35px;
+  }
+
+  .skills h3 {
+    font-size: 18px;
+  }
+
+  .skills {
+    width: 100%;
+    padding: 30px 0;
+  }
+
+  .fill {
+    height: 100%;
+    transition: width 4s ease; /* animação suave */
+  }
+
+  .barra {
+    height: 10px;
+  }
+
+  footer p:nth-child(1) {
+    font-size: 23px;
+    margin-top: -70px;
+  }
+
+  /* HAMBÚRGUER ANIMADO */
+  #menu-btn {
+    display: block; /* aparece no mobile */
+    font-size: 28px;
+    cursor: pointer;
+    color: #fff;
+    z-index: 1001;
+    border: none;
+    background: none;
+    transition: transform 0.3s ease;
+  }
+
+  #menu-btn.active {
+    transform: rotate(90deg); /* ícone gira */
+  }
+
+  .navegacao {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: -220px; /* começa escondido à direita */
+    width: 200px;
+    background: #111;
+    padding: 20px;
+    border-radius: 0 0 0 12px;
+    transition: right 0.3s ease; /* animação de deslizar */
+  }
+
+  .navegacao.active {
+    right: 0; /* quando ativo, desliza para posição correta */
+  }
+
+  .navegacao li {
+    margin: 10px 0;
+  }
+
+  .navegacao li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+  }
+
+  .navegacao li a:hover {
+    color: #f9004d;
+  }
+}
+
+/* Celulares médios/grandes */
+@media (min-width: 481px) and (max-width: 768px) {
+  .logo1 {
+    color: red;
+  }
+}
+
+/* Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .logo1 {
+    color: pink;
+  }
 }
